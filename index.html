@@ -1,1 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Mamas 🤍</title>
 
+<style>
+body{
+margin:0;
+background:#fff7f3;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+
+.box{
+max-width:500px;
+padding:30px;
+}
+
+button{
+padding:15px 25px;
+font-size:18px;
+background:#ffb6c1;
+border:none;
+border-radius:12px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff9fb0;
+}
+
+#surat{
+display:none;
+margin-top:30px;
+font-size:18px;
+line-height:1.8;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>🤍 Untuk Mamas Adzril 🤍</h1>
+
+<p>Kalau belum waktunya jangan dibuka yaa 🤏🏻</p>
+
+<button onclick="buka()">Buka Surat 💌</button>
+
+<div id="surat">
+
+<h2>Hai Mamas 🤍</h2>
+
+<p>
+Ini baru website pertama yang adek buat khusus buat mamas.
+Nanti surat panjangnya kita isi bareng yaa hihii.
+</p>
+
+<p>
+Semoga mamas selalu sehat,
+selalu dimudahkan jalannya,
+dan semua impian mamas bisa Allah kabulkan.
+Aamiin 🤍
+</p>
+
+<p>
+- dari adek -
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function buka(){
+document.getElementById("surat").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
